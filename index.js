@@ -3,6 +3,7 @@ import dotenv from 'dotenv';
 dotenv.config();
 
 import routeUsuario from './app/routes/routes.usuario.js';
+import routeAuth from './app/routes/routes.auth.js';
 
 const app = express();
 const PORT = 3000;
@@ -12,6 +13,7 @@ app.use(express.json());
 
 // Registrar las rutas de usuarios
 app.use('/api', routeUsuario);
+app.use('/api', routeAuth);
 
 // Ruta de prueba
 app.get('/', (req, res) => {
