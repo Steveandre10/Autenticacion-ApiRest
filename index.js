@@ -1,4 +1,7 @@
 import express from 'express';
+import dotenv from 'dotenv';
+dotenv.config();
+
 import routeUsuario from './app/routes/routes.usuario.js';
 
 const app = express();
